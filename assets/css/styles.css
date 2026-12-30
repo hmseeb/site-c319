@@ -793,6 +793,25 @@ address { font-style: normal; }
 
 .form-note { margin: 1rem 0 0; font-size: .85rem; color: var(--text-mute); }
 
+.contact-form-wrap, .field, .field select { min-width: 0; }
+.sms-consent {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: .4rem .75rem;
+  margin-block: 1.5rem;
+  font-size: .94rem;
+  line-height: 1.55;
+}
+.sms-consent input { width: 1.25rem; height: 1.25rem; margin: .1rem 0 0; accent-color: var(--brass-ink); }
+.sms-consent input, .sms-consent label { cursor: pointer; }
+.sms-consent p { grid-column: 2; font-weight: 600; }
+
+.policy { max-width: 46rem; padding-block: clamp(2rem, 6vw, 4rem); }
+.policy h2 { font-size: 1.5rem; margin-top: 2rem; }
+.policy-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-bottom: 1rem; }
+.back-to-contact, .policy-links a { color: var(--brass-light); display: inline-flex; align-items: center; min-height: 44px; }
+.back-to-contact:hover, .policy-links a:hover { color: var(--on-dark); }
+
 /* -------------------------------- Footer --------------------------------- */
 .site-footer {
   background: var(--ink-2);

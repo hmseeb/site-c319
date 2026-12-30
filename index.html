@@ -505,6 +505,13 @@
               <textarea id="f-message" name="What happened" rows="5" placeholder="Charges, court date, and anything we should know."></textarea>
             </div>
 
+            <input type="hidden" name="Inquiry consent version" value="2026-12-31">
+            <div class="sms-consent">
+              <input type="checkbox" id="sms-consent" name="Consent to texts" value="Yes" autocomplete="off" aria-describedby="sms-links">
+              <label for="sms-consent">I agree to receive texts from the Law Offices of Victoria Clemans about my inquiry. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help. Consent is not required to submit this form.</label>
+              <p id="sms-links"><a href="/privacy/">Privacy Policy</a> · <a href="/sms-terms/">SMS Terms</a></p>
+            </div>
+
             <button class="btn btn-primary btn-lg btn-block" type="submit">Request confidential consultation</button>
             <p class="form-note">Prefer to talk now? <a href="tel:+13104886357">Call (310) 488-6357</a>. Submitting this form does not create an attorney&ndash;client relationship.</p>
           </form>
@@ -533,6 +540,8 @@
         <li><a href="#community">Community</a></li>
         <li><a href="#reviews">Reviews</a></li>
         <li><a href="/review" class="review-link">Leave us a review</a></li>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+        <li><a href="/sms-terms/">SMS Terms</a></li>
       </ul>
     </nav>
 
